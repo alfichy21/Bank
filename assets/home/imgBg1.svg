@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="46.9193" height="46.2947" viewBox="0 0 46.9193 46.2947" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Bg">
+<path id="Fill 1" d="M28.0291 13.3751H18.8989C15.5717 13.3751 13.6866 15.2601 13.6866 18.5869V27.7076C13.6866 31.0344 15.5717 32.9194 18.8989 32.9194H28.0291C31.3562 32.9194 33.2326 31.0344 33.2326 27.7076V18.5869C33.2326 15.2601 31.3562 13.3751 28.0291 13.3751Z" fill="url(#paint0_linear_0_192)"/>
+<g id="Fill 2" opacity="0.5" filter="url(#filter0_f_0_192)">
+<path d="M26.4799 17L20.4451 17C18.246 17 17 18.1858 17 20.2786L17 26.0161C17 28.109 18.246 29.2947 20.4451 29.2947L26.4799 29.2947C28.679 29.2947 29.9193 28.109 29.9193 26.0161L29.9193 20.2786C29.9193 18.1858 28.679 17 26.4799 17Z" fill="#E31352"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_192" x="2.38419e-07" y="-4.76837e-07" width="46.9193" height="46.2947" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="8.5" result="effect1_foregroundBlur_0_192"/>
+</filter>
+<linearGradient id="paint0_linear_0_192" x1="24.8986" y1="24.456" x2="7.72431" y2="32.8073" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF759F"/>
+<stop offset="1" stop-color="#FF196E"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,7 @@
+# Only the v22 prototype and its assets are tracked
+/*
+!/.gitignore
+!/index.html
+!/mtb-neo-home-v22.html
+!/assets/
+!/README.md

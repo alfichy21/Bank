@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1" height="146" viewBox="0 0 1 146" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Stitch / Right" d="M0.5 0V2.02778M0.5 146V143.972M0.5 6.08333V10.1389M0.5 14.1944V18.25M0.5 22.3056V26.3611M0.5 30.4167V34.4722M0.5 38.5278V42.5833M0.5 46.6389V50.6945M0.5 54.75V58.8056M0.5 62.8611V66.9167M0.5 70.9722V75.0278M0.5 79.0834V83.1389M0.5 87.1945V91.25M0.5 95.3056V99.3611M0.5 103.417V107.472M0.5 111.528V115.583M0.5 119.639V123.694M0.5 127.75V131.806M0.5 135.861V139.917" stroke="url(#paint0_linear_0_120)" stroke-opacity="0.6"/>
+<defs>
+<linearGradient id="paint0_linear_0_120" x1="1" y1="0" x2="1" y2="146" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="0.485577" stop-color="white" stop-opacity="0.24"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
